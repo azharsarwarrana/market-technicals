@@ -1,0 +1,51 @@
+{
+  "name": "market-technicals",
+  "version": "0.1.0",
+  "description": "Technical indicators for price series in plain JavaScript with no dependencies: moving averages, RSI, MACD, stochastics, ADX, CCI, pivot points, weekly and monthly resampling, performance and monthly returns.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "technical-indicators",
+    "technical-analysis",
+    "finance",
+    "markets",
+    "sma",
+    "ema",
+    "wma",
+    "hull-moving-average",
+    "rsi",
+    "stochastic-rsi",
+    "macd",
+    "stochastic",
+    "adx",
+    "cci",
+    "williams-r",
+    "ultimate-oscillator",
+    "awesome-oscillator",
+    "ichimoku",
+    "vwma",
+    "pivot-points",
+    "ohlc",
+    "resample"
+  ],
+  "author": "Azhar Sarwar (https://azharsarwar.com)",
+  "license": "MIT",
+  "repository": "github:azharsarwarrana/market-technicals"
+}
